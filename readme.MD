@@ -22,3 +22,7 @@ This module creates the following resources.
 
 * vpc_cidr - (Required). User must supply the CIDR for VPC.
 * project_name - (Required). User must supply the project nae.
+* Tags - Optional
+* public_subnet_cidrs - (Required) User should supply the CIDRs for subnets
+* private - (Required) User should supply the CIDRs for subnets
+* database - (Required) User should supply the CIDRs for subnets
