@@ -1,4 +1,3 @@
-
 variable "vpc_cidr" {
   type        = string
   description = "Please provide VPC CIDR"
